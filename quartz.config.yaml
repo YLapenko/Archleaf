@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: ru-RU
-  baseUrl: ylapenko.github.io/Archleaf
+  baseUrl: https://archleaf.top
   ignorePatterns:
     - private
     - templates
